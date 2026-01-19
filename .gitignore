@@ -1,0 +1,147 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+.yarn/
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+*.tsbuildinfo
+
+# Environment variables - CRITICAL: Never commit these files
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+.env*.local
+
+# API keys and secrets
+*.pem
+*.key
+secrets.json
+credentials.json
+service-account.json
+*-credentials.json
+*-secrets.json
+
+# Supabase
+.supabase/
+supabase/.env
+supabase/.temp/
+
+# IDE and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+*.iml
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# Cache
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+*.tscache
+.turbo/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+
+# Generated files
+*.generated.*
+.vercel/
+.netlify/
+
+# FFmpeg related
+*.wasm.map
+
+# Video/Media processing temp files
+*.mp4.tmp
+*.webm.tmp
+*.mov.tmp
+ffmpeg-output/
+
+# User uploads (local development)
+uploads/
+user-uploads/
+generated-assets/
+
+# Debug
+.debug/
+debug.log
+
+# Package manager locks (choose one and remove from gitignore)
+# Uncomment the lock files you don't want to track:
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Storybook
+storybook-static/
+
+# PWA files
+**/public/sw.js
+**/public/workbox-*.js
+**/public/worker-*.js
+
+# Sentry
+.sentryclirc
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Certificates
+*.crt
+*.cer
+*.ca-bundle
+
+# Private configuration
+private/
+.private/
+config.local.js
+config.local.ts
+config.local.json
